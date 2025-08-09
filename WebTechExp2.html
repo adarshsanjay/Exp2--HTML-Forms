@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Examination Result Inquiry</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef7ff;
+            padding: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        form {
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 320px;
+            border-radius: 5px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="text"], select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+        }
+        .radio-group {
+            margin-top: 5px;
+        }
+        .radio-group label {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Examination Result Inquiry Form</h2>
+
+    <form action="result.html" method="post">
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="student_name" required>
+
+        <label for="roll">Roll Number:</label>
+        <input type="text" id="roll" name="roll_number" required>
+
+        <label for="class">Class:</label>
+        <select id="class" name="class">
+            <option value="10">Class 10</option>
+            <option value="11">Class 11</option>
+            <option value="12">Class 12</option>
+        </select>
+
+        <label for="dob">Date of Birth (DD-MM-YYYY):</label>
+        <input type="text" id="dob" name="dob" placeholder="DD-MM-YYYY" required>
+
+        <label>Exam Type:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="exam_type" value="regular" required> Regular</label>
+            <label><input type="radio" name="exam_type" value="supplementary"> Supplementary</label>
+        </div>
+
+        <input type="submit" value="Check Result">
+    </form>
+
+</body>
+</html>
